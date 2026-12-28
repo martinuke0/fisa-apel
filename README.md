@@ -20,6 +20,18 @@ Tu schimbi doar pragurile din `config/default.json`: factura minimă pentru drum
 
 Aceleași praguri pentru toată firma. Nu copiezi codul pentru fiecare oraș sau client.
 
+## Cum îl arăți
+
+```bash
+PYTHONPATH=src python -m fisa_apel examples/sample.json
+```
+
+Tastezi `examples/sample.json`: proprietar, factură 450, umbră mică, țiglă.
+
+Înapoi vine banda `mergi` și titlul «Merită vizita».
+
+Îi spui să schimbe pragurile din `config/default.json`, nu codul.
+
 ## Problem
 
 A one-person installer loses the morning on calls that cannot become a job: the caller is not the owner, the roof is eternit, the bill is too small to pay for the drive, or the house already has panels and only wants a chat.
@@ -127,6 +139,8 @@ docker run --rm -v "$PWD/examples/sample.json:/input.json:ro" fisa-apel /input.j
 ```
 
 The image runs as a non-root user. Workdir is `/app`, so the baked-in `config/default.json` is the one that applies. Mount another file and pass `--config /config.json` only after you also mount that file; a missing `--config` path is skipped and the image default is used.
+
+Deploying this for a paying client needs a commercial license; evaluation and private customization are free. See LICENSE.
 
 ## Exit codes
 
