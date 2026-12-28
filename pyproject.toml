@@ -1,0 +1,12 @@
+[project]
+name = "fisa-apel"
+version = "0.1.0"
+description = "Triage a residential solar call before anyone drives."
+requires-python = ">=3.11"
+readme = "README.md"
+
+[project.scripts]
+fisa-apel = "fisa_apel.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

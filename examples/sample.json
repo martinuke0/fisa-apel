@@ -1,0 +1,9 @@
+{
+  "owner": true,
+  "monthly_bill": 450,
+  "shade": "low",
+  "has_pv": false,
+  "wants_battery": false,
+  "when": "now",
+  "roof": "tile"
+}
